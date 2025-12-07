@@ -74,8 +74,10 @@ def exploratory_plots(df):
     species_colors = {'Adelie': "#FC2D2D", 'Gentoo': "#504ECD", 'Chinstrap': "#45D182"}
 
     # boxplots of measurements by species
-    fig, axes = plt.subplots(1, 3, figsize=(15, 5))
+    fig, axes = plt.subplots(2, 2, figsize=(14, 10))
+    axes = axes.flatten()
     measurements = [('culmen_length', 'Bill Length (mm)'),
+                   ('culmen_depth', 'Bill Depth (mm)'),
                    ('flipper_length', 'Flipper Length (mm)'),
                    ('body_mass', 'Body Mass (g)')]
 
